@@ -22,6 +22,10 @@
                 <h2><a href="/product/<?= $item->getId() ?>"><?= htmlspecialchars($item->getName(), ENT_QUOTES, 'UTF-8') ?></a></h2>
                 <p class="category"><?= htmlspecialchars($categoryNames[$item->getCategoryId()] ?? 'Без категории', ENT_QUOTES, 'UTF-8') ?></p>
                 <p class="price"><?= htmlspecialchars($item->getFormattedPrice(), ENT_QUOTES, 'UTF-8') ?></p>
+                <form method="post" action="/cart/add">
+                    <input type="hidden" name="product_id" value="<?= $item->getId() ?>">
+                    <button type="submit">В корзину</button>
+                </form>
             </article>
         <?php endforeach; ?>
     </div>

@@ -14,10 +14,16 @@
             <a href="/">Главная</a>
             <a href="/catalog">Каталог</a>
             <a href="/about">О магазине</a>
+            <a href="/cart">Корзина (<span id="cart-count"><?= (int) $cartCount ?></span>)</a>
         </nav>
     </header>
 
     <main class="main">
+        <?php if (!empty($flash)): ?>
+            <div class="flash flash-<?= htmlspecialchars($flash['type'], ENT_QUOTES, 'UTF-8') ?>">
+                <?= htmlspecialchars($flash['message'], ENT_QUOTES, 'UTF-8') ?>
+            </div>
+        <?php endif; ?>
         <?= $content ?>
     </main>
 
