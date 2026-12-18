@@ -43,6 +43,11 @@ final class Product
 
     public function getFormattedPrice(): string
     {
-        return number_format($this->price, 0, '', ' ') . ' ₽';
+        return self::formatMoney($this->price);
+    }
+
+    public static function formatMoney(int $amount): string
+    {
+        return number_format($amount, 0, '', ' ') . ' ₽';
     }
 }
