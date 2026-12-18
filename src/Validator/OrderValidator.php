@@ -24,8 +24,8 @@ final class OrderValidator
         $name = trim((string) ($input['name'] ?? ''));
         if ($name === '') {
             $errors['name'] = 'Введите имя.';
-        } elseif (mb_strlen($name) > 100) {
-            $errors['name'] = 'Имя не должно быть длиннее 100 символов.';
+        } elseif (strlen($name) > 200) {
+            $errors['name'] = 'Имя не должно быть слишком длинное.';
         }
 
         $email = trim((string) ($input['email'] ?? ''));

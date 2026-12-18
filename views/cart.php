@@ -35,4 +35,5 @@
 </table>
 
 <p class="total">Итого: <strong><?= htmlspecialchars($total, ENT_QUOTES, 'UTF-8') ?></strong></p>
+<p><a class="button" href="/checkout">Оформить заказ</a></p>
 <p><a href="/catalog">← Продолжить покупки</a></p>

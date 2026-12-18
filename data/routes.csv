@@ -8,3 +8,6 @@ GET;/cart;CartController;show
 POST;/cart/add;CartController;add
 POST;/cart/update;CartController;update
 POST;/cart/remove;CartController;remove
+GET;/checkout;CheckoutController;form
+POST;/checkout;CheckoutController;submit
+GET;/order/{id};CheckoutController;success
